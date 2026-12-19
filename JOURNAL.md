@@ -390,6 +390,7 @@
     - Finally done with this project SMH ```:l```
     - 11/20: Used the converting software to convert all the 3MF files into STEP... https://convert3d.org/3mf-to-stp/app
     - 11/21: Apparently forgot to add prices so I spent about 20 or so minutes doing so...
+    - 12/19: Porting everything to this website journal..
     <p align="left">
     <img src="images\finalImage.png" width="300" height="300" alt="Finally done image...">
     </p>
