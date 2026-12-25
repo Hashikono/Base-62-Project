@@ -2,7 +2,7 @@
 An Arduino calculator/converter for arbitrary bases from 1-62 using an oversimplified keyboard and 2 kb of RAM :<
 
 # Why did I make this:
-Always wanted to make some sort of computer with the arduino and found that no one has tried to optimize the universal base converter into an incredibly weak system, much less even make a clauclator out of it...
+Always wanted to make some sort of computer with the arduino and found that no one has tried to optimize the universal base converter into an incredibly weak system, much less even make a calculator out of it...
 
 # Did I regret this (somehow no):
 - Made me grateful of modern computer memory capacity **:l**
